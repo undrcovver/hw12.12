@@ -39,7 +39,18 @@
             borderRadius: '20px'
         };
 
-        ReactDOM.createRoot
+        ReactDOM.createRoot(document.getElementById("app"))
+        .render(
+            <div className={userClassName} style={styleObj}>
+                <p>Full name: {user.getFullName()}</p>
+                <p>Age: {user.age}</p>
+                </div>
+        )
+        ReactDOM.createRoot(document.getElementById("app2"))
+                .render(
+                    <div className={userClassName}>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit est omnis deserunt tempore nihil totam deleniti fuga laudantium facilis pariatur? Ullam nulla, obcaecati quidem, officia veritatis eius aut magni libero eos vero ea incidunt porro dolorem, commodi reprehenderit nemo! Repudiandae laboriosam accusamus reprehenderit ea aperiam adipisci fugiat corrupti incidunt sint.</p>
+                    </div>);
     </script>
 </body>
 </html>
