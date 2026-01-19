@@ -7,19 +7,39 @@
     <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>\
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        .user-info {
+            margin-top: 10px;
+            padding: 8px;
+            border: 1px black solid;
+        }
+    </style>
 </head>
 <body>
-    <div id="root"></div>
+    <div id="app"></div>
+    <div id="app2"></div>
     <script type="text/babel">
-        let div = document.getElementById("root")
-        const root = ReactDOM.createRoot(div)
-        root.render(
-            <div>
-                <p>Название группы: Но лёгкие болят</p>
-                <p>Участники нашей группы: Сергей Печень, Владимир Уши, Александр Поджелудочная и неповторимый Сахам Золотые ручки</p>
-                <p>Альбомы: "Пища развлекается", "И снова минус печень", "Никак не закрыть ушки"</p>
-            </div>
-        )
+        const user = {
+            id : 5,
+            age : 33,
+            firstName: 'Tom',
+            lastName : 'Smith',
+            getFullName: function(){
+                return `${this.firstName} ${this.lastName}`;
+            }
+        };
+        const userClassName = "user-info";
+
+        const styleObj = {
+            color: 'red',
+            fontFamily: 'Verdana',
+            backgroundColor: 'yellow',
+            border: '2px solid black',
+            borderRadius: '20px'
+        };
+
+        ReactDOM.createRoot
     </script>
 </body>
 </html>
